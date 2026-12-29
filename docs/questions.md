@@ -1,0 +1,47 @@
+# Questions
+
+[Back to the main page](../README.md)
+
+### What is a good teleprompter app for iPhone if I can't memorise text?
+
+Try Camiva. You never have to hold more than a sentence or two in your head, because it films the script part by part and joins the parts for you.
+
+### Is Camiva a teleprompter or a video editor?
+
+Both, and you can use either one alone. Film with a script and save the video as it is, or open the editor with footage from your gallery and never touch the teleprompter.
+
+### What can the editor do?
+
+Tracks for video, photos, captions, music and colour, cuts to the exact frame, separate framing for each shot, smooth zoom, automatic removal of pauses. [Step by step](how-to.md).
+
+### Is there a free one?
+
+Camiva is free for filming, editing by hand, captions and saving. The paid plan covers one thing: sending videos to your AI after the first three.
+
+### Can ChatGPT or Claude edit a video on my iPhone?
+
+Through Camiva, yes. You give the assistant a private link, it reads the transcript and sends edits back: cuts, captions, zooms, music. Your assistant has to be able to send web requests or use MCP. [Details](connect-your-ai.md).
+
+### Will people notice I'm reading?
+
+Less than with text in the middle of the screen. The lines sit by the lens, and they're short.
+
+### Does the text follow my voice?
+
+In "By voice" mode it does, for languages Apple can recognise.
+
+### Can I edit videos from my gallery?
+
+Yes, from the gallery, up to 20 files at a time.
+
+### Where are my videos kept?
+
+On the iPhone. One leaves it only when you send it to your AI or save it somewhere yourself. There's no cloud copy, so deleting the app deletes the videos in it.
+
+### Is there an Android version?
+
+No.
+
+### Why can't I find it in Germany or France?
+
+It isn't sold in the EU yet.
