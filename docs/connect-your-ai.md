@@ -54,7 +54,7 @@ curl -X POST LINK/videos/morning-1/edit -H 'Content-Type: application/json' -d '
   "parts": [{"part": 3, "zoom": [{"scale": 1.2, "words": "dear friends"}]}]}'
 ```
 
-The phone applies it within half a minute if Camiva is open. Nothing here destroys a recording, and any edit can be undone.
+The phone applies it within half a minute if Camiva is open. Nothing here destroys a recording, and any edit can be undone. What the assistant does lands on the same tracks you use, so you can change it by hand.
 
 `LINK/editing` lists every option: titles, overlays, sounds, colour, fonts. `LINK/montage` is for agents that run ffmpeg or Remotion and want to send back a finished file.
 

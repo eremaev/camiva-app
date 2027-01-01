@@ -12,7 +12,7 @@ Both, and you can use either one alone. Film with a script and save the video as
 
 ### What can the editor do?
 
-Tracks for video, photos, captions, music and colour, cuts to the exact frame, separate framing for each shot, smooth zoom, automatic removal of pauses. [Step by step](how-to.md).
+Tracks for video, photos, captions, music and colour, cuts to the exact frame, separate framing for each shot, smooth zoom, speed from 0.25× to 4×, your own font, project templates, an edit history and automatic removal of pauses. It saves in 4K or Full HD. [Step by step](how-to.md).
 
 ### Is there a free one?
 

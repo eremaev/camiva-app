@@ -6,7 +6,7 @@ Camiva is two tools in one iPhone app: a teleprompter and a video editor with tr
 
 The teleprompter splits a script into parts of one or two sentences and shows them next to the front camera while it records. Every part is a separate take, so after a mistake you only film that part again.
 
-The editor has tracks for video, photos, captions, music and colour. You can cut to the exact frame, give every shot its own framing, zoom smoothly between two points, and reuse a finished project with new footage.
+The editor has tracks for video, photos, captions, music and colour. You can cut to the exact frame, give every shot its own framing, zoom smoothly between two points, and keep a finished project as a template for new footage.
 
 You can do the editing by hand, or connect ChatGPT, Claude or another assistant that writes scripts and edits what you have filmed.
 
@@ -57,12 +57,16 @@ This repository has only the documentation, the app itself is not open source.
 - if the video was edited somewhere else before, the app finds the cuts in it
 - captions are timed to the voice; a copy without captions can be saved too
 - cuts to the exact frame
-- a finished project can be duplicated and filled with new footage
+- speed from 0.25× to 4×, and the volume can be set at any point
+- captions move with a finger right on the video, in your own font if you have one
+- a template keeps the music, captions and colour of a project, and you only swap the video
+- edit history: go back to an older version
+- saves in 4K or Full HD
 - works with videos and photos from the gallery, up to 20 at once
 
 ## Pages
 
-- [How to do common things](docs/how-to.md): read a script on camera, edit a video from the gallery, zoom, reuse a song project
+- [How to do common things](docs/how-to.md): read a script on camera, edit a video from the gallery, zoom, reuse a song with a template
 - [Connect ChatGPT, Claude or another AI](docs/connect-your-ai.md): the link, MCP, requests with examples
 - [Prompts to copy](docs/prompts.md)
 - [Questions](docs/questions.md)

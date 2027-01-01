@@ -4,7 +4,7 @@
 
 ## Read a script while recording on iPhone
 
-1. Tap **Paste text**. An empty line in the text starts a new part.
+1. Tap **Script** and paste your text. Every line becomes a part of its own.
 2. Tap **Film**. The first part shows up next to the camera.
 3. Read it, stop, swipe. With **By voice** on you don't swipe, the app hears that you've finished.
 4. Said it badly? Film that part again. Both takes are kept until you choose.
@@ -18,7 +18,7 @@ Camiva looks for silence between words and shortens it. Open the video and you'l
 
 ## Edit a video you already have
 
-Tap **From gallery** and choose the files, up to 20 at once. They land on tracks. If one of them was edited before, Camiva finds the joins inside it, and you can crop every shot separately. That helps when a horizontal video has to become a vertical one and the person keeps moving around the frame.
+Tap **Editor** and choose the files, up to 20 at once. They land on tracks. If one of them was edited before, Camiva finds the joins inside it, and you can crop every shot separately. That helps when a horizontal video has to become a vertical one and the person keeps moving around the frame.
 
 ## Zoom in slowly on one moment
 
@@ -30,7 +30,7 @@ Points close together give a fast push. Far apart, a slow drift. If you want the
 
 ## Same song, new footage every time
 
-Say you're a musician and post the same chorus from different concerts. Build the project once: song, lyrics as captions, colour. Next time duplicate it and tap **Replace** on the video. Lyrics and music stay where they were.
+Say you're a musician and post the same chorus from different concerts. Build the project once: song, lyrics as captions, colour. Then tap **Save template** under the tracks. Next time open the **Templates** tab, choose the template and pick the new video. Lyrics and music stay where they were.
 
 Camiva tries to line the new recording up with the song by its sound. When it isn't sure it says so, and you move the clip yourself.
 
