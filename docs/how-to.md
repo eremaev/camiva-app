@@ -20,6 +20,14 @@ Camiva looks for silence between words and shortens it. Open the video and you'l
 
 Tap **Editor** and choose the files, up to 20 at once. They land on tracks. If one of them was edited before, Camiva finds the joins inside it, and you can crop every shot separately. That helps when a horizontal video has to become a vertical one and the person keeps moving around the frame.
 
+## Add captions to a video from the gallery
+
+This needs version 1.17.
+
+1. Open the video in **Editor**, tap the plus on the left and choose **Subtitles from speech**.
+2. Check the language and tap **Make subtitles**.
+3. Drag a phrase on the picture to move it, tap it to fix the words. **Position and size for all** gives the other phrases the same place.
+
 ## Zoom in slowly on one moment
 
 1. Choose the clip and tap **Points**. The first point is already there, at the needle.
@@ -31,6 +39,8 @@ Points close together give a fast push. Far apart, a slow drift. If you want the
 ## Same song, new footage every time
 
 Say you're a musician and post the same chorus from different concerts. Build the project once: song, lyrics as captions, colour. Then tap **Save template** under the tracks. Next time open the **Templates** tab, choose the template and pick the new video. Lyrics and music stay where they were.
+
+From version 1.17 you can also start without a video: **Templates**, then **Create your own template**. Pick a caption style, a font, music and colour.
 
 Camiva tries to line the new recording up with the song by its sound. When it isn't sure it says so, and you move the clip yourself.
 

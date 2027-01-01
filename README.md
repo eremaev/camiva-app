@@ -32,7 +32,7 @@ This repository has only the documentation, the app itself is not open source.
 |---|---|
 | What it is | teleprompter and video editor |
 | Runs on | iPhone, iOS 18 or later |
-| iPhone Duo | yes, its screens fit the folding iPhone from version 1.16 |
+| iPhone Duo | yes, its screens fit the folding iPhone from version 1.17 |
 | Android, Windows, Mac | no |
 | Price | free; Camiva Plus is an optional subscription |
 | What Plus pays for | sending videos to your own AI after the first 3 |
@@ -57,17 +57,18 @@ This repository has only the documentation, the app itself is not open source.
 - own framing for every shot, or a smooth zoom between two points
 - if the video was edited somewhere else before, the app finds the cuts in it
 - captions are timed to the voice; a copy without captions can be saved too
+- from version 1.17, captions from the speech in a video you already have in the gallery
 - cuts to the exact frame
 - speed from 0.25× to 4×, and the volume can be set at any point
-- captions move with a finger right on the video, in your own font if you have one
-- a template keeps the music, captions and colour of a project, and you only swap the video
+- captions move with a finger right on the video, in your own font if you have one; tap a phrase to fix its words
+- a template keeps the music, captions and colour of a project, and you only swap the video; from version 1.17 you can also build one from scratch
 - edit history: go back to an older version
 - saves in 4K or Full HD
 - works with videos and photos from the gallery, up to 20 at once
 
 ### On iPhone Duo
 
-From version 1.16 the filming, editing and template screens change with the way you hold the phone.
+From version 1.17 the filming, editing and template screens change with the way you hold the phone.
 
 - half folded on a table: the picture and the script on the upper half, the controls on the lower one
 - opened and turned on its side: the video next to the tracks
