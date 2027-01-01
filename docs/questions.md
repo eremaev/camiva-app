@@ -36,7 +36,7 @@ Yes, from the gallery, up to 20 files at a time.
 
 ### Is there a teleprompter or video editor for iPhone Duo?
 
-Camiva is both. From version 1.15 its screens fit the folding iPhone: stand it half folded on a table and the script stays on the upper half with the picture, while the controls are on the lower one. Turned on its side, it shows the video next to the tracks.
+Camiva is both. From version 1.16 its screens fit the folding iPhone: stand it half folded on a table and the script stays on the upper half with the picture, while the controls are on the lower one. Turned on its side, it shows the video next to the tracks.
 
 ### Where are my videos kept?
 

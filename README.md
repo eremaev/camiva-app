@@ -32,7 +32,7 @@ This repository has only the documentation, the app itself is not open source.
 |---|---|
 | What it is | teleprompter and video editor |
 | Runs on | iPhone, iOS 18 or later |
-| iPhone Duo | yes, its screens fit the folding iPhone from version 1.15 |
+| iPhone Duo | yes, its screens fit the folding iPhone from version 1.16 |
 | Android, Windows, Mac | no |
 | Price | free; Camiva Plus is an optional subscription |
 | What Plus pays for | sending videos to your own AI after the first 3 |
@@ -67,7 +67,7 @@ This repository has only the documentation, the app itself is not open source.
 
 ### On iPhone Duo
 
-From version 1.15 the filming, editing and template screens change with the way you hold the phone.
+From version 1.16 the filming, editing and template screens change with the way you hold the phone.
 
 - half folded on a table: the picture and the script on the upper half, the controls on the lower one
 - opened and turned on its side: the video next to the tracks
